@@ -33,7 +33,7 @@
   ],
   "exclude": [
     "node_modules",
-    "apps",
+    "app",
     "app/api/src",
     "app/api/**/*.ts"
   ]
