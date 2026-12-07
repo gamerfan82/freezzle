@@ -10,6 +10,7 @@ import type { NextConfig } from "next";
 const apiOrigin = process.env.API_ORIGIN ?? "http://localhost:3001";
 
 const nextConfig: NextConfig = {
+  pageExtensions: ["tsx", "ts", "jsx", "js"],
   async rewrites() {
     return [
       {
